@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#151a25">
+<title>와우 포에버 사제 파밍 가이드</title><meta name="description" content="WoW Forever 60레벨 암흑·신성 사제 던전, 공격대, 구매 장비 파밍 체크리스트">
+<style>
+:root{color-scheme:dark;--bg:#10131b;--panel:#181e2b;--panel2:#202839;--line:#2c3547;--text:#eef1f7;--muted:#a7b0c3;--purple:#c7a5ff;--gold:#ffd78a;--green:#78dabc;--blue:#9bbdea;--radius:14px}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Malgun Gothic",sans-serif;font-size:16px;line-height:1.5}button,input,select{font:inherit;color:inherit}button,select,input[type=checkbox]{cursor:pointer}a{color:#9cc8ff;text-underline-offset:3px}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}.shell{max-width:1320px;margin:auto;padding:0 28px}.brand{display:flex;align-items:center;gap:11px;color:#d3d8e4;font-size:13px;letter-spacing:.11em;font-weight:750;padding:18px 0;border-bottom:1px solid #2b3444}.crest{display:grid;place-items:center;background:#33264b;color:#dbc0ff;border:1px solid #65488d;border-radius:10px;width:31px;height:31px;font-size:20px}.brand .date{margin-left:auto;color:var(--muted);font-size:13px;letter-spacing:0;font-weight:500}.hero{padding:33px 0 24px;display:grid;grid-template-columns:1.35fr 1fr;gap:24px;align-items:center}.tag{color:#a8b5ca;font-size:13px;font-weight:750;letter-spacing:.08em}h1{font-size:clamp(29px,4vw,45px);margin:5px 0 9px;line-height:1.2;letter-spacing:-.055em}h1 span{color:var(--gold)}.lead{color:var(--muted);font-size:16px;margin:0}.specbox{display:grid;grid-template-columns:1fr 1fr;gap:10px}.specinfo{border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);padding:14px 16px}.specinfo strong{display:block;font-size:17px;margin-bottom:5px}.specinfo p{margin:0;font-size:14px;color:#cbd1de;line-height:1.5}.shadowtext{color:var(--purple)}.holytext{color:var(--gold)}.stat{color:var(--muted);font-size:13px;margin-top:5px}.tabs{display:flex;gap:6px;border-bottom:1px solid var(--line);padding:0;overflow-x:auto;scrollbar-width:thin}.tab{display:flex;align-items:center;gap:7px;background:transparent;border:0;border-radius:9px 9px 0 0;padding:13px 17px;white-space:nowrap;font-weight:720;color:#aab5c7;font-size:15px;border-bottom:3px solid transparent}.tab span{font-size:12px;color:#929eb2;font-variant-numeric:tabular-nums}.tab.active{background:var(--panel);color:var(--gold);border-color:var(--gold)}.tab:hover{background:var(--panel2)}.toolbar{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:20px 0 14px;align-items:center}.filterset,.controls{display:flex;gap:7px;align-items:center;flex-wrap:wrap}.seg{display:flex;gap:3px;background:#161c29;border:1px solid var(--line);border-radius:10px;padding:3px}.seg button{background:transparent;color:var(--muted);border:0;border-radius:7px;padding:7px 12px;font-size:14px;font-weight:700;white-space:nowrap}.seg button.on{background:#39465c;color:#fff}.seg [data-spec=shadow].on{background:#483866;color:#e0caff}.seg [data-spec=holy].on{background:#5c4a2b;color:#ffdf9a}.seg [data-spec=both].on{background:#2e514a;color:#a3f1d8}.search{min-width:230px;padding:10px 13px;border:1px solid var(--line);background:var(--panel);border-radius:9px}.search:focus{border-color:var(--blue)}select,.button{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:9px 11px;font-size:14px;color:#d8dfec}.toggle{display:flex;align-items:center;gap:7px;font-size:14px;color:#c0c8d8;white-space:nowrap}.toggle input{accent-color:#78dabc;width:17px;height:17px}.hint{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:#151b27;margin-bottom:14px;color:var(--muted);font-size:13px}.hint strong{color:var(--text)}.legend{display:flex;gap:13px;flex-wrap:wrap;align-items:center}.legend b{color:var(--gold);letter-spacing:.05em}.progress{display:flex;gap:9px;align-items:center;white-space:nowrap}.track{width:95px;height:6px;border-radius:99px;background:#343c4b;overflow:hidden}.track i{display:block;height:100%;background:var(--green);width:0}.group{margin:19px 0 25px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--panel)}.grouphead{display:flex;align-items:center;gap:12px;justify-content:space-between;background:#222b3b;padding:14px 16px}.grouphead h2{font-size:18px;margin:0;letter-spacing:-.03em}.grouphead small{font-size:13px;color:#b5bed0;font-weight:500}.grouphead .summary{color:#b9c5d7;font-size:13px;text-align:right}.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;text-align:left;table-layout:fixed}th{font-size:13px;font-weight:600;color:#aeb9cb;background:#1b2331;padding:10px 12px;border-bottom:1px solid var(--line)}td{padding:13px 12px;border-bottom:1px solid #293247;vertical-align:middle;font-size:14px}tr:last-child td{border:0}tbody tr:hover{background:#202839}th.check{width:44px}th.boss{width:19%}th.slot{width:90px}th.item{width:25%}th.rating{width:100px}th.why{width:auto}td.check{text-align:center;padding-left:9px;padding-right:9px}td.check input{width:19px;height:19px;accent-color:var(--green);margin:0}td.boss{color:#c5ccda;font-size:14px}td.slot{color:#c7d1e0;font-size:13px}.itemname{display:block;color:#f1f3fb;font-weight:750;font-size:15px;line-height:1.4;word-break:keep-all}.en{display:block;font-size:12px;color:#a9b4c8;line-height:1.35;margin-top:3px;overflow-wrap:anywhere}.labels{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}.pill{display:inline-flex;border-radius:5px;font-size:12px;padding:2px 6px;border:1px solid #47556a;color:#ccd7e9;line-height:1.35;white-space:nowrap}.pill.bis{background:#4a3921;color:#ffda9c;border-color:#755b36}.pill.tier{background:#233c48;border-color:#3d6981;color:#9bd4f0}.pill.temp{background:#392f52;border-color:#6d568b;color:#d2b6ff}.pill.shared{border-color:#3c786a;background:#24473f;color:#a5efd8}.stars{white-space:nowrap;font-size:14px;letter-spacing:.025em;display:block;color:var(--gold)}.stars.shadow{color:var(--purple)}.rest{color:#505b70}.none{color:#8090a5}.reason{font-size:13px;color:#cbd3e2;line-height:1.45}.ref{font-size:12px;color:#8faed8;text-decoration:none;display:inline-block;margin:5px 8px 0 0}.ref:hover{text-decoration:underline}tr.owned{opacity:.48;background:#131925}tr.owned .itemname{text-decoration:line-through}.notice{border:1px solid #4d435c;background:#211c2e;font-size:14px;color:#cfc2e4;padding:13px 16px;border-radius:10px;margin:12px 0 20px}.notice strong{color:#ead8ff}.empty{padding:45px 15px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:12px}.footer{border-top:1px solid var(--line);margin:36px 0 0;padding:22px 0 38px;color:var(--muted);font-size:13px}.footer h3{color:var(--text);margin:0 0 9px;font-size:16px}.footer details{margin:12px 0}.sources{display:flex;flex-wrap:wrap;gap:9px 15px}.footer p{margin:10px 0}.mobilelabels{display:none}.route{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 12px}.route button{background:transparent;border:1px solid var(--line);border-radius:8px;color:#b8c5d8;padding:6px 11px;font-size:13px}.route button.chosen{border-color:var(--gold);background:#392e23;color:#ffdfa4}.route button:hover{background:var(--panel2)}
+@media(max-width:940px){.shell{padding:0 18px}.hero{grid-template-columns:1fr;gap:15px}.specinfo{padding:12px}th.boss{width:20%}th.item{width:27%}th.rating{width:83px}th.slot{width:66px}td,th{padding-left:9px;padding-right:9px}.stars{font-size:12px}}
+@media(max-width:680px){.shell{padding:0 12px}.brand{padding:12px 0;font-size:11px;gap:7px}.brand .date{font-size:11px}.hero{padding:20px 0 16px}.lead{font-size:14px}.specinfo strong{font-size:15px}.specinfo p{font-size:12px}.stat{font-size:12px}.tabs{margin:0 -12px;padding:0 12px}.tab{padding:12px 11px;font-size:14px}.toolbar{margin:14px 0 9px;align-items:stretch}.filterset,.controls{width:100%}.seg{width:100%}.seg button{flex:1;padding:7px 8px}.controls .search{width:100%;min-width:0}.controls select{flex:1}.hint{padding:10px;gap:8px}.legend{gap:9px}.group{margin:13px 0 19px}.grouphead{padding:11px 12px}.grouphead h2{font-size:16px}.grouphead .summary{font-size:11px}.tablewrap{overflow:visible}table,tbody{display:block}thead{display:none}tbody tr{display:grid;grid-template-columns:30px 1fr 90px 90px;grid-template-areas:'check item item item' 'check boss boss boss' 'check slot sh ho' 'check why why why';padding:11px 10px;border-bottom:1px solid var(--line);gap:4px 4px}tbody tr:last-child{border-bottom:0}tbody td{display:block;border:0;padding:0;min-width:0}td.check{grid-area:check;text-align:left;padding:3px 0}td.item{grid-area:item}td.boss{grid-area:boss;font-size:12px;color:#a4afc3}td.slot{grid-area:slot;align-self:end;color:#b8c4d5}td.shadow-col{grid-area:sh}td.holy-col{grid-area:ho}td.why{grid-area:why;padding-top:5px}.mobilelabels{display:inline;color:#aab4c5;font-size:12px;margin-right:4px}.stars{font-size:13px}.rowrating{display:flex;flex-direction:column}.labels{margin-top:4px}.en{font-size:12px}.reason{font-size:13px}.itemname{font-size:16px}.route{max-height:114px;overflow:auto}.note{font-size:13px}.progress{font-size:12px}.footer{margin-top:24px}}
+</style>
+</head><body>
+<main class="shell">
+<header class="brand"><span class="crest" aria-hidden="true">✦</span> WOW FOREVER · PRIEST <span class="date">1.60.1 · 2026.12.17 기준</span></header>
+<section class="hero"><div><div class="tag">LEVEL 60 GEAR GUIDE</div><h1>사제 <span>파밍 가이드</span></h1><p class="lead">암흑·신성 사제의 만렙 장비를 획득처별로 확인하고 체크하세요.</p></div><div class="specbox"><div class="specinfo"><strong class="shadowtext">암흑 사제 · DPS</strong><p>주문 적중(상한까지) → 주문 피해 → 치명타</p><div class="stat">암흑 집중 5% 반영, 적중 초과 주의</div></div><div class="specinfo"><strong class="holytext">신성 사제 · HEAL</strong><p>치유량 ≈ 정신력 → 5초당 마나 → 지능</p><div class="stat">긴 전투는 마나 회복 장신구 별도 준비</div></div></div></section>
+<nav class="tabs" id="tabs" aria-label="획득 경로"></nav>
+<div class="toolbar"><div class="filterset"><div class="seg" id="specs" aria-label="특성 선택"><button class="on" data-spec="all">전체</button><button data-spec="shadow">암사</button><button data-spec="holy">신사</button><button data-spec="both">겸용</button></div><label class="toggle"><input type="checkbox" id="high"> ★★★★ 이상</label></div><div class="controls"><input id="search" class="search" type="search" placeholder="아이템·보스·부위 검색" aria-label="아이템·보스·부위 검색"><select id="slot" aria-label="부위 필터"><option value="">모든 부위</option></select><label class="toggle"><input type="checkbox" id="hide"> 획득 완료 숨김</label></div></div>
+<div class="hint"><div class="legend"><span><b>★★★★★</b> 최우선</span><span><b>★★★★</b> 추천</span><span><b>★★★</b> 대안</span><span>★~★★ 임시</span><span>— 비추천</span></div><div class="progress"><strong id="counter">0/0</strong> 획득 완료 <div class="track"><i id="bar"></i></div></div></div>
+<div class="route" id="route" aria-label="획득처 선택"></div>
+<div class="notice" id="notice"></div>
+<div id="result" aria-live="polite"></div>
+<section class="footer"><h3>기준 및 출처</h3><p>60레벨 기준. 별점은 프리레이드/현재 T1 단계에서 해당 특성의 획득 가치와 대체 가능성을 종합한 편집상 추천이며, 실제 장착 중인 아이템에 따라 달라집니다. BiS는 출처별 최적 장비 후보로 시뮬레이션·세트 보너스·적중 상한에 따라 변경될 수 있습니다. 겸용은 두 특성 모두 ★★★ 이상인 장비를 뜻합니다.</p><p>한국어 아이템명은 검색 보조용 번역·음역을 포함하며 실제 클라이언트 명칭과 다를 수 있습니다. 영어 원문과 네임드, 연결된 출처를 기준으로 확인하세요. 신규 공격대의 잠정 표기는 데이터가 아직 완성되지 않았다는 의미입니다. 출시 초기 미확인 드롭률과 경매장 실시간 가격은 표시하지 않았습니다.</p><details open><summary>참고 자료 (누르면 원문 확인)</summary><div class="sources" id="sources"></div></details><button class="button" id="reset">획득 체크 초기화</button><p>체크 상태는 현재 브라우저에만 저장됩니다. 다른 기기나 방문자에게 공유되지 않습니다. 비공식 팬 가이드 · Blizzard와 무관.</p></section>
+</main><script>const SOURCES = {
+ S:['Method 암사 · 12/4','https://www.method.gg/wow-forever/class-guides/shadow-priest/bis-gear-and-stats'],
+ H:['Method 신사 · 12/16','https://www.method.gg/wow-forever/class-guides/holy-priest/bis-gear-and-stats'],
+ B:['BisBeard 사제 · 12/14','https://forever.bisbeard.com/guides/priest-pre-raid-bis'],
+ M:['MythicSim 암사 · 12/16 (잠정)','https://www.mythicsim.com/wow-forever/bis/shadow-priest'],
+ D:['Forever DB 던전 전리품','https://azerothforeverhq.com/loot/'],
+ K:['검은아귀 요새 실측 드롭','https://azerothforeverhq.com/loot/blackmaw-hold/'],
+ F:['ForeverDB 검은아귀 요새','https://foreverdb.net/guide/blackmaw-hold'],
+ G:['ForeverDB 구체자의 정원','https://foreverdb.net/guide/shapers-terrace'],
+ T:['Method 0.5티어 퀘스트','https://www.method.gg/wow-forever/dungeon-tier-sets-and-full-tier-dungeon-set-quest-chain-guide-in-wow-forever'],
+ R:['Method 공격대 전리품 · 12/14','https://www.method.gg/wow-forever/all-wow-forever-phase-1-raid-loot-hyjal-summit-the-barrow-deeps-and-onyxias-lair'],
+ V:['Method T1 세트 교환','https://www.method.gg/wow-forever/all-wow-forever-tier-one-raid-sets-sources-and-quests'],
+ C:['언더마인 주화 가격 · 12/16','https://conquestcapped.com/guides/wow-forever/wow-forever-tarnished-undermine-real/'],
+ W:['WoWDB 사제 장비','https://thewowdb.com/wow-forever/guides/bis/priest/']
+};
+// 탭|지역|보스/획득처|한국어 검색 보조명|영어 원문|부위|암사|신사|구분|평가 이유|출처
+const RAW=`
+던전|스트라솔름 후문 (저승)|먹보 람스타인 / Ramstein the Gorger|움직이는 사슬 목걸이|Animated Chain Necklace|목|2|5|BiS|신사 레이드 진입 전 최우선 목걸이. 공격대 단계에서도 유지 후보|HB
+던전|스트라솔름 후문 (저승)|남작 리븐데어 / Baron Rivendare|불경한 자의 홀|Scepter of the Unholy|한손 무기|5|1|BiS|암사 한손 무기 후보. 보조장비와 함께 비교|S
+던전|스트라솔름 후문 (저승)|남작 리븐데어 / Baron Rivendare|고귀한 자의 로브|Robes of the Exalted|가슴|0|5|강추|재봉술 없이 구할 수 있는 강력한 치유 로브|HB
+던전|스트라솔름 후문 (저승)|남작 리븐데어 / Baron Rivendare|기원의 치마|Devout Skirt|다리|4|4|T0|0.5티어 3단계 재료. 두 특성용 업그레이드 확인|T
+던전|스트라솔름 후문 (저승)|남작 리븐데어 / Baron Rivendare|리트신의 사악한 마법봉|Ritssyn's Wand of Bad Mojo|마법봉|3|0|대안|암사 주문 피해 마법봉 대안|M
+던전|스트라솔름 후문 (저승)|말레키 / Maleki the Pallid|말레키의 발싸개|Maleki's Footwraps|발|4|1|강추|암사 피해 장비 후보. 재봉·나락 신발과 비교|M
+던전|스트라솔름 후문 (저승)|말레키 / Maleki the Pallid|기원의 신발|Devout Sandals|발|4|4|T0|0.5티어 3단계 교환용|T
+던전|스트라솔름 후문 (저승)|집정관 바르실라스 / Magistrate Barthilas|진홍색 펠트 모자|Crimson Felt Hat|머리|4|2|강추|암사 머리 즉시 업그레이드 후보|MW
+던전|스트라솔름 후문 (저승)|일반 몬스터|기원의 팔보호구|Devout Bracers|손목|4|4|T0|0.5티어 첫 단계 재료. 착귀 구매도 가능|T
+던전|스트라솔름 정문 (이승)|포병대장 윌리 / Cannon Master Willey|진주층 껍질 목걸이|Nacreous Shell Necklace|목|5|0|BiS|암사 프리레이드 최상위 목걸이 후보|SM
+던전|스트라솔름 정문 (이승)|대십자군 다스로한 / Grand Crusader Dathrohan|엘프 마법사의 선물|Gift of the Elven Magi|한손 무기|2|5|BiS|신사 한손 무기 상위 후보. 치유 보조장비와 조합|H
+던전|스트라솔름 정문 (이승)|포병대장 윌리 / Cannon Master Willey|구원|Redemption|양손 지팡이|1|4|대안|치유 지팡이 대안|H
+던전|스트라솔름 정문 (이승)|기록관 갈포드 / Archivist Galford|기원의 장갑|Devout Gloves|손|4|4|T0|0.5티어 2단계 재료. 착귀|T
+던전|스트라솔름 정문 (이승)|스컬 / Skul (희귀)|스컬의 섬뜩한 손길|Skul's Ghastly Touch|마법봉|5|1|BiS|암사 마법봉 상위권. 희귀 보스 확인|BM
+던전|스트라솔름 정문 (이승)|일반 몬스터|기원의 팔보호구|Devout Bracers|손목|4|4|T0|0.5티어 1단계. 정문·후문에서 수집|T
+던전|스칼로맨스|암흑스승 간들링 / Darkmaster Gandling|뼈마디 마법봉|Bonecreeper Stylus|마법봉|4|5|BiS|신사 프리레이드 상위권, 암사도 유효한 마법봉|HBM
+던전|스칼로맨스|암흑스승 간들링 / Darkmaster Gandling|기원의 머리장식|Devout Crown|머리|5|4|T0|0.5티어 4단계. 암사 Virtuous Cowl 후보|ST
+던전|스칼로맨스|암흑스승 간들링 / Darkmaster Gandling|교장의 지팡이|Headmaster's Charge|양손 지팡이|4|2|강추|범용 캐스터 지팡이. 한손 조합과 비교|M
+던전|스칼로맨스|잔다이스 바로브 / Jandice Barov|회개의 지팡이|Staff of Metanoia|양손 지팡이|0|4|대안|신사 초반 치유 무기 대안|H
+던전|스칼로맨스|라스 프로스트위스퍼 / Ras Frostwhisper|알란나의 포옹|Alanna's Embrace|가슴|4|2|강추|암사 주문 피해 로브 대안|M
+던전|스칼로맨스|간들링 전 6명의 방 보스|매장의 어깨보호구|Burial Shawl|어깨|4|1|대안|암사 주문 피해 어깨 대안|M
+던전|검은바위 나락 (BRD)|골렘 군주 아젤마크 / Golem Lord Argelmach|전방위 마법 장화|Omnicast Boots|발|5|1|BiS|암사 추천 신발. 적중·주증 세팅과 비교|SB
+던전|검은바위 나락 (BRD)|골렘 군주 아젤마크 / Golem Lord Argelmach|두 번째 바람|Second Wind|장신구|0|5|강추|신사 마나 회복 장신구. 긴 전투에 활용|HB
+던전|검은바위 나락 (BRD)|투기장 / Ok'Thor the Breaker|반토크 장식띠|Ban'thok Sash|허리|5|1|BiS|암사 주문 적중 세팅 프리레이드 후보|S
+던전|검은바위 나락 (BRD)|공주 모이라 / Princess Moira Bronzebeard|고귀한 전령의 손|Hands of the Exalted Herald|손|0|5|BiS|신사 치유 장갑 최우선 후보|H
+던전|검은바위 나락 (BRD)|일곱 현자의 상자 / Chest of the Seven|은총의 망치|The Hammer of Grace|한손 무기|0|4|강추|신사 한손 치유 무기 대안|H
+던전|검은바위 나락 (BRD)|로드 로코르 / Lord Roccor|잃어버린 희망의 어깨보호구|Mantle of Lost Hope|어깨|0|4|대안|달빛매듭 어깨 구입 전 파밍 후보|H
+던전|검은바위 나락 (BRD)|피네어스 다크바이어 / Fineous Darkvire|선임 설계사의 바지|Senior Designer's Pantaloons|다리|1|4|대안|신사 치유 다리 장비 대안|H
+던전|검은바위 나락 (BRD)|화염술사 로어그레인 / Pyromancer Loregrain|불꽃 지팡이|Kindling Stave|양손 지팡이|3|3|대안|화저 +10 및 주문 피해·치유 +60 (화저용)|H
+던전|검은바위 첨탑 하층 (LBRS)|대군주 오모크 / Highlord Omokk|하늘구름 다리보호구|Skyshroud Leggings|다리|5|1|BiS|암사 최우선 바지 후보|SB
+던전|검은바위 첨탑 하층 (LBRS)|병참장교 지그리스 / Quartermaster Zigris|권능의 손|Hands of Power|손|4|1|강추|재봉 장갑의 드롭 대안|M
+던전|검은바위 첨탑 하층 (LBRS)|우로크 둠하울 / Urok Doomhowl|장미꽃 반지|Rosewine Circle|반지|0|4|강추|신사 마나 유지형 반지 대안|H
+던전|검은바위 첨탑 하층 (LBRS)|모르 그레이후프 / Mor Grayhoof (0.5 소환)|신성한 권리의 고서|Tome of Divine Right|보조장비|0|4|대안|소환 보스. 신사 한손 무기와 조합|H
+던전|검은바위 첨탑 하층 (LBRS)|첨탑 일반 몬스터|기원의 허리띠|Devout Belt|허리|4|4|T0|0.5티어 2단계 재료. 착귀|T
+던전|혈투의 전장 북쪽|경비병 몰다르·슬립킥 / Guard Mol'dar or Slip'kik|최고의 손목보호구|Sublime Wristguards|손목|5|2|BiS|암사 프리레이드 손목 상위권|SM
+던전|혈투의 전장 북쪽|공물 상자 / Gordok Tribute Chest|오우거 마법사의 지팡이|Rod of the Ogre Magi|양손 지팡이|5|1|BiS|암사 양손 무기 후보. 공물런에서만 획득|S
+던전|혈투의 전장 북쪽|왕 고르독 / King Gordok|밝게 빛나는 돌|Brightly Glowing Stone|보조장비|0|4|강추|신사 치유 보조장비 대안|H
+던전|혈투의 전장 북쪽|대장 크롬크러쉬 / Captain Kromcrush|보름달 장화|Boots of the Full Moon|발|0|4|대안|신사 치유 장화 대안|H
+던전|혈투의 전장 북쪽|초루쉬 / Cho'Rush the Observer|마나 주입 마법봉|Mana Channeling Wand|마법봉|1|3|대안|신사 마나 유지 세팅용 대안|H
+던전|혈투의 전장 서쪽|일리안나 레이븐오크 / Illyanna Ravenoak|신부의 바지|Padre's Trousers|다리|0|5|BiS|신사 치유 다리 프리레이드 상위권|H
+던전|혈투의 전장 서쪽|마법학자 칼렌드리스 / Magister Kalendris|정신력 흡수 부적|Mindtap Talisman|장신구|1|4|강추|신사 마나 유지 장신구|H
+던전|혈투의 전장 서쪽|이몰타르 / Immol'thar|초승달의 검|Blade of the New Moon|한손 무기|5|0|BiS|암사 한손 무기 대안. 사제는 단검 사용 가능|S
+던전|혈투의 전장 동쪽|칼날바람 알진 / Alzzin the Wildshaper|채찍덩굴 장식띠|Whipvine Cord|허리|0|4|강추|신사 치유 허리 대안|H
+던전|검은아귀 요새 (신규)|간수 임판 / Impaan the Imprisoner|어둠의 소환 로브|Robes of Dark Summons|가슴|5|1|BiS|주문 적중 포함 +1.8%, 주문 피해·치유 +21. 암사 초반 핵심|SKF
+던전|검은아귀 요새 (신규)|속박 풀린 영혼 / Unbound Spirit|어두운 야망의 두건|Cowl of Dark Ambition|머리|4|1|강추|주문 피해 +21, 지능 +16, 체력 +18|F
+던전|검은아귀 요새 (신규)|검은아귀 거수 / Blackmaw Behemoth|검은 거인의 바지|Trousers of the Ebon Giant|다리|3|3|대안|주문 피해·치유 +21 및 정신력 +16. 겸용 임시 장비|F
+던전|구체자의 정원 (신규)|Titanosaur|깊은 포효의 장식띠|Deeproar Cord|허리|2|3|대안|지능·정신력, 치명타. 초반 대체 허리|G
+던전|구체자의 정원 (신규)|Direhorn Matriarch|공포뿔의 장엄한 망토|Regal Direhorn Drape|등|2|2|대안|주문 피해·치유 +12. 상위 망토 전 임시|G
+던전|검은바위 첨탑 상층 (별도)|제드 룬워처 / Jed Runewatcher (희귀)|브라이어우드 갈대|Briarwood Reed|장신구|5|1|BiS|암사의 우선 파밍 장신구. 제드 존재 확인 후 입장|SM
+던전|검은바위 첨탑 상층 (별도)|사령관 드라키사스 / General Drakkisath|용족의 문장|Draconic Infused Emblem|장신구|5|2|BiS|암사 상위 장신구 후보. 화저 세팅에도 활용|SB
+던전|검은바위 첨탑 상층 (별도)|사령관 드라키사스 / General Drakkisath|그나르의 이빨|Tooth of Gnarr|목|2|4|대안|신사 목걸이 대안|H
+던전|검은바위 첨탑 상층 (별도)|사령관 드라키사스 / General Drakkisath|기원의 로브|Devout Robe|가슴|4|4|T0|0.5티어 4단계 교환용|T
+던전|검은바위 첨탑 상층 (별도)|솔라카르 플레임리스 / Solakar Flamewreath|기원의 어깨보호구|Devout Mantle|어깨|5|4|T0|0.5티어 3단계 교환용. 암사 상위 어깨 후보|ST
+던전|검은바위 첨탑 상층 (별도)|군주 발타라크 / Lord Valthalak (0.5 소환)|고통의 다리보호구|Leggings of Torment|다리|4|1|강추|암사 대안. 0.5티어 소환 조건 확인|M
+던전|검은바위 첨탑 상층 (별도)|군주 발타라크 / Lord Valthalak (0.5 소환)|마법의 룬 반지|Rune Band of Wizardry|반지|4|1|강추|암사 반지 후보. 0.5티어 소환 필요|M
+공격대|하이잘 정상 (20인)|Bandalar|봉헌의 반지|Votive Ring|반지|0|4|대안|신사 치유 반지 대안|H
+공격대|하이잘 정상 (20인)|Bandalar|달빛 각성 손목띠|Moonwake Bands|손목|4|1|잠정|암사 시뮬레이션 상위 손목 후보|M
+공격대|하이잘 정상 (20인)|Ancient of Decay|부패자의 망토|Decayer's Drape|등|5|1|잠정 BiS|암사 T1 시뮬 기준 최고 망토|M
+공격대|하이잘 정상 (20인)|Ancient of Decay|시든 가지의 로브|Robe of Withered Boughs|가슴|5|1|잠정 BiS|암사 T1 시뮬 기준 최고 가슴|M
+공격대|하이잘 정상 (20인)|Ancient of Decay|일곱 번째 환영의 숄|Shawl of the Seventh Vision|머리|4|1|잠정|암사 머리 상위 대안|M
+공격대|하이잘 정상 (20인)|Time-Lost Battalion|아스트라이아의 약속|Astraea's Promise|반지|1|5|BiS|신사 공격대 최우선 반지 후보|H
+공격대|하이잘 정상 (20인)|Time-Lost Battalion|별빛 장막|Astral Veil|등|4|1|잠정|암사 망토 상위 대안|M
+공격대|하이잘 정상 (20인)|Sylvestris Dusksong|회복의 돌풍 허리띠|Belt of Restorative Gales|허리|0|5|BiS|신사 공격대 치유 허리 최상위 후보|H
+공격대|하이잘 정상 (20인)|Sylvestris Dusksong|폭풍날개 머리장식|Tempestwing Circlet|머리|4|1|잠정|암사 머리 대안|M
+공격대|하이잘 정상 (20인)|Sylvestris Dusksong|충격 씨앗 아뮬렛|Shockseed Amulet|목|4|1|잠정|암사 목걸이 상위 대안|M
+공격대|하이잘 정상 (20인)|Old Gloomlurker|안개에 짜인 장갑|Mirewoven Mitts|손|5|1|잠정 BiS|암사 T1 시뮬 기준 최고 장갑|MR
+공격대|하이잘 정상 (20인)|Old Gloomlurker|잊힌 울부짖음의 마법봉|Wand of Forgotten Wails|마법봉|5|1|잠정 BiS|암사 상위 마법봉. 실제 드롭 확인 권장|M
+공격대|하이잘 정상 (20인)|Old Gloomlurker|마지막 예언자의 손싸개|Last Seer's Handwraps|손|0|4|대안|신사 티어 장갑의 대안|HR
+공격대|하이잘 정상 (20인)|Old Gloomlurker|보이지 않는 속삭임의 로브|Robe of Unseen Whispers|가슴|1|4|대안|신사 치유 가슴 대안|HR
+공격대|하이잘 정상 (20인)|Gharalis the Abyssal|꿈 없는 하늘 어깨보호구|Dreamless Sky Epaulets|어깨|5|1|잠정 BiS|암사 시뮬 최상위 어깨. 드롭 검증 필요|M
+공격대|하이잘 정상 (20인)|Gharalis the Abyssal|빙의의 허리띠|Cincture of Possession|허리|4|1|잠정|암사 허리 대안. 대마법사 허리띠와 비교|MR
+공격대|하이잘 정상 (20인)|Kathris the Haunted|영혼 파쇄 지팡이|Soulrip Staff|양손 지팡이|5|1|잠정 BiS|암사 무기 최우선 후보. 레이드 전리품 표에도 등재|MR
+공격대|하이잘 정상 (20인)|Kathris the Haunted|잃어버린 자매의 족쇄|Shackles of Lost Sisters|손목|3|5|BiS|신사 최상위 손목, 암사 대안|HMR
+공격대|하이잘 정상 (20인)|Kathris the Haunted|비명의 걸음 슬리퍼|Shriekstep Slippers|발|5|1|잠정 BiS|암사 T1 시뮬 기준 상위 신발|MR
+공격대|하이잘 정상 (20인)|Kathris the Haunted|속삭이는 사슬 아뮬렛|Whisperchain Amulet|목|3|4|대안|암·신 공용 목걸이 후보|HMR
+공격대|하이잘 정상 (20인)|Kathris the Haunted|타락한 파수꾼 어깨 토큰|Corrupted Pauldrons of the Sentinel|어깨|4|5|T1|암사 Mantle / 신사 Pauldrons of Conviction 교환·제작|V
+공격대|하이잘 정상 (20인)|Anara Chillwind|창백한 빛의 마법봉|Wand of Pale Light|마법봉|1|5|BiS|신사 공격대 상위 마법봉|H
+공격대|하이잘 정상 (20인)|Anara Chillwind|첫 여사제의 어깨|Shoulders of the First Priestess|어깨|0|4|대안|신사 티어 어깨 대안|HR
+공격대|하이잘 정상 (20인)|Anara Chillwind|마지막 빛의 반지|Ring of Last Light|반지|4|1|잠정|암사 반지 후보|M
+공격대|하이잘 정상 (20인)|Elder Minderel|검은가시 장화|Blackthorne Boots|발|0|5|BiS|신사 공격대 최상위 신발 후보|HR
+공격대|하이잘 정상 (20인)|Elder Minderel|견고한 믿음의 머리장식|Headdress of Enduring Faith|머리|0|4|대안|신사 T1 투구 대안|HR
+공격대|하이잘 정상 (20인)|Elder Minderel|활력의 수의|Shroud of Vitality|등|0|4|대안|야생의 장막과 비교|HR
+공격대|하이잘 정상 (20인)|Tracker Stillwind|타락한 파수꾼 장화 토큰|Corrupted Boots of the Sentinel|발|4|4|T1|암사 Treads / 신사 Boots of Conviction|V
+공격대|하이잘 정상 (20인)|Tracker Stillwind|야생 직물 바지|Wildweave Pants|다리|4|1|잠정|암사 바지 대안|MR
+공격대|하이잘 정상 (20인)|Council of Thorns|평온의 발싸개|Footwraps of Serenity|발|4|2|잠정|암사 신발 대안|M
+공격대|하이잘 정상 (20인)|Nythus the Dreambound|속박된 용의 반지|Band of the Bound Wyrm|반지|5|1|잠정 BiS|암사 T1 시뮬 최상위 반지|MR
+공격대|하이잘 정상 (20인)|Nythus the Dreambound|절망의 끝|Despair's End|보조장비|1|4|대안|신사 한손 무기 조합 후보|HR
+공격대|하이잘 정상 (20인)|The Wild King|왕의 맹약|King's Covenant|목|5|1|잠정 BiS|암사 T1 시뮬 최상위 목걸이|M
+공격대|하이잘 정상 (20인)|The Wild King|만들어지지 않은 왕의 손목띠|Bracers of the Unmade King|손목|5|1|잠정 BiS|암사 T1 시뮬 최상위 손목|M
+공격대|하이잘 정상 (20인)|The Wild King|타락한 파수꾼 가슴 토큰|Corrupted Chestguard of the Sentinel|가슴|4|4|T1|암사 Garb / 신사 Robes of Conviction|V
+공격대|하이잘 정상 (20인)|전설 무기 연계 퀘스트|속삭이는 나무 탈드라미르|Taldramir, the Whispering Wood|양손 지팡이|0|5|전설|신사 장기 최종 무기 목표. 일반 드롭이 아님|H
+공격대|지하 심굴 (10인)|Chillhowl|공허한 여왕의 왕관|Crown of the Hollow Queen|머리|5|1|잠정 BiS|암사 T1 시뮬 최상위 머리. 전리품 표 등재|MR
+공격대|지하 심굴 (10인)|Chillhowl|에스칸다르의 가죽|Eskhandar's Pelt|등|4|1|잠정|암사 망토 대안|MR
+공격대|지하 심굴 (10인)|Khalith the Dreadspinner|공포로 짠 다리싸개|Dreadspun Legwraps|다리|4|1|잠정|암사 바지 상위 대안|MR
+공격대|지하 심굴 (10인)|Khalith the Dreadspinner|교수목 지팡이|Gallowsbough|양손 지팡이|1|4|강추|신사 치유 무기 대안|H
+공격대|지하 심굴 (10인)|Well of Sorrow|압도적인 힘의 다리보호구|Leggings of Overwhelming Power|다리|5|1|잠정 BiS|암사 T1 시뮬 최고 다리. 전리품 표 등재|MR
+공격대|지하 심굴 (10인)|Well of Sorrow|슬픔의 반영|Sorrow's Reflection|마법봉|5|5|겸용 상위|암사 시뮬 최고권, 신사 공격대 상위 후보|HM
+공격대|지하 심굴 (10인)|Amethrax|보랏빛 다이아몬드 반지|Ring of Violet Diamonds|반지|4|1|잠정|암사 반지 대안|M
+공격대|지하 심굴 (10인)|Ravus and Darlissa|달리사의 포옹|Darlissa's Embrace|가슴|4|2|잠정|암사 주문 가슴 대안|M
+공격대|지하 심굴 (10인)|토큰 드롭 위치 확인 필요|신념의 장갑 / 손보호대|Gloves of Conviction / Handguards of Conviction|손|4|5|T1·확인|파수꾼 손 토큰으로 제작. 세부 보스 미확정|HV
+공격대|지하 심굴 (10인)|토큰 드롭 위치 확인 필요|신념의 바지 / 다리보호구|Pants of Conviction / Leggings of Conviction|다리|4|5|T1·확인|파수꾼 다리 토큰 제작. 세부 보스 미확정|HV
+공격대|오닉시아의 둥지 (40인)|오닉시아 / Onyxia|타락한 파수꾼 투구 토큰|Corrupted Helm of the Sentinel|머리|4|5|T1|암사 Crown / 신사 Halo of Conviction|HV
+공격대|오닉시아의 둥지 (40인)|오닉시아 / Onyxia|왕국의 열쇠|Key to the Kingdom|양손 지팡이|5|2|잠정|암사 강력한 무기, Soulrip Staff 전까지 후보|M
+공격대|오닉시아의 둥지 (40인)|오닉시아 / Onyxia|대모의 부름|Matron's Call|한손 무기|1|5|BiS|신사 최상위 한손 치유 무기|H
+공격대|오닉시아의 둥지 (40인)|오닉시아 / Onyxia|비늘 조각|Shard of the Scale|장신구|0|4|강추|신사 마나 유지 장신구 대안|H
+공격대|오닉시아의 둥지 (40인)|오닉시아 / Onyxia|새끼용 어미의 장식띠|Sash of the Broodmother|허리|1|4|대안|신사 치유 허리 대안|H
+공격대|오닉시아의 둥지 (40인)|오닉시아 머리 퀘스트|오닉시아 이빨 목걸이|Onyxia Tooth Pendant|목|4|0|잠정|암사 목걸이 대안. 머리 보상 선택 전 비교|M
+공격대|오닉시아의 둥지 (40인)|오닉시아 머리 퀘스트|용사냥꾼의 인장|Dragonslayer's Signet|반지|4|1|잠정|암사 반지 대안. 머리 보상 선택 전 비교|M
+구매·제작|언더마인 주화 (무법항)|Pix Xizzix · 75개|집중자의 반지|Channeler's Ring|반지|5|0|BiS|지능 +14, 적중 +1%, 주문 피해 +9. 암사 우선 구매|SBC
+구매·제작|언더마인 주화 (무법항)|Pix Xizzix · 75개|비전 직물 망토|Arcanoweave Cloak|등|5|1|BiS|암사 프리레이드 상위 망토|SBC
+구매·제작|언더마인 주화 (무법항)|Pix Xizzix · 125개|약점 분석기|Weakness Analyzer|장신구|4|1|강추|주문 피해·치유 +18, 사용 치명타 +5%. 다른 주화 장신구와 동시 착용 불가|CW
+구매·제작|언더마인 주화 (무법항)|Pix Xizzix · 75개|빛의 축복 반지|Blessed Band of Light|반지|1|5|BiS|신사 치유 반지. 11/13 이후 적중 제거됨|HBC
+구매·제작|언더마인 주화 (무법항)|Pix Xizzix · 125개|평온의 장막|Serenity Field|장신구|0|5|강추|치유 +21, 사용 정신력 +72/15초. 신사 추천|HBC
+구매·제작|언더마인 주화 (무법항)|Pix Xizzix · 100개|참회자의 장식띠|Penitent's Cinch|허리|0|5|BiS|신사 프리레이드 허리 상위권|H
+구매·제작|언더마인 주화 (무법항)|Pix Xizzix · 75개|회복의 망토|Drape of Recovery|등|0|4|강추|야생의 장막 대안. 골드 지출 절약|HC
+구매·제작|언더마인 주화 (무법항)|Pix Xizzix · 100개|마술사의 장식띠|Magician's Cord|허리|4|1|강추|12/1 이후 사제 착용 가능. 제작 허리 대안|MC
+구매·제작|경매장 / 제작 의뢰|재봉술 · 착귀|겨울밤의 로브|Robe of Winter Night|가슴|5|0|BiS|암흑 주문 피해를 위한 핵심 로브|SBM
+구매·제작|경매장 / 제작 의뢰|재봉술|악마매듭 장갑|Felcloth Gloves|손|5|0|BiS|암사 전용 딜 장갑 상위 후보|SM
+구매·제작|경매장 / 제작 의뢰|재봉술|악마매듭 어깨보호구|Felcloth Shoulders|어깨|4|0|강추|암사 T0.5 전 대안|MW
+구매·제작|경매장 / 제작 의뢰|재봉술 · 착귀|주문 숙련의 장갑|Gloves of Spell Mastery|손|5|4|겸용 상위|암사 시뮬 상위, 신사도 대안. 가격 비교|BM
+구매·제작|경매장 / 제작 의뢰|재봉술 · 착귀|대마법사의 허리띠|Belt of the Archmage|허리|5|3|BiS|암사 T1 시뮬에서도 상위권. 신사는 치유 허리와 비교|BM
+구매·제작|경매장 / 제작 의뢰|재봉술 · 착귀|달빛매듭 머리장식|Mooncloth Circlet|머리|1|5|BiS|신사 프리레이드 머리 최상위 후보|HB
+구매·제작|경매장 / 제작 의뢰|재봉술 · 착귀|달빛매듭 어깨보호구|Mooncloth Shoulders|어깨|1|5|BiS|신사 프리레이드 어깨 최상위 후보|HB
+구매·제작|경매장 / 제작 의뢰|가죽세공 · 착귀|야생의 장막|Hide of the Wild|등|1|5|BiS|신사 핵심 망토. 공격대에서도 유지 후보|HB
+구매·제작|경매장 / 제작 의뢰|장화 제작 · 세나리온 의회 우호적 도안|무리돌봄이 발싸개|Swarmtender's Footpads|발|0|5|BiS|신사 프리레이드 장화 추천. 제작 전문기술은 출처 간 차이 있어 도안 확인|HB
+구매·제작|경매장 / 제작 의뢰|재봉술|대지매듭 로브/손목|Earthenweave Vest / Earthenweave Cuffs|가슴·손목|1|4|대안|신사 가성비 제작 후보|H
+구매·제작|경매장 / 제작 의뢰|재봉술|나무구렁의 지혜|Wisdom of the Timbermaw|허리|1|4|강추|신사 주화 허리 대안|HB
+구매·제작|경매장 / 제작 의뢰|마법부여 제작 · 착귀|빛의 횃불|Torch of Light|마법봉|1|4|강추|신사 제작 마법봉 후보|HW
+구매·제작|경매장 / 제작 의뢰|월드 드롭 · 착귀|처녀의 고리|Maiden's Circle|반지|4|2|강추|암사 반지 대안. 시세 보고 구매|SM
+구매·제작|경매장 / 제작 의뢰|월드 드롭 · 착귀|에드워드의 손|Hand of Edward the Odd|한손 무기|1|4|대안|신사 무기 대안. 가격이 비싸면 던전 우선|H
+구매·제작|경매장 / 제작 의뢰|월드 드롭 · 착귀|빛나는 브라이트우드 지팡이|Glowing Brightwood Staff|양손 지팡이|2|4|BiS 후보|신사 양손 후보. 고가면 치유 한손 조합을 우선|H
+구매·제작|경매장 / 제작 의뢰|다크문 축제 · 야수 카드 세트|다크문 카드: 푸른용|Darkmoon Card: Blue Dragon|장신구|1|5|BiS|신사 장기 마나 유지 핵심 장신구 후보|H
+구매·제작|본인 제작 (사제 재봉)|재봉술 · 획득 시 귀속|신앙의 로브|Truefaith Vestments|가슴|0|5|BiS|신사 핵심 로브. 완제품 구매 불가, 직접 제작 필요|HB
+구매·제작|경매장 / 제작 의뢰|착귀 T0 · 경매장|기원의 팔보호구·허리띠·장갑|Devout Bracers / Belt / Gloves|손목·허리·손|4|4|T0|티어 퀘스트 재료. 가격이 합리적이면 시간 절약|T
+퀘스트·평판|퀘스트 보상|It's Dangerous To Go Alone (운고로)|아쿠에멘타스의 영혼|Spirit of Aquementas|보조장비|5|1|BiS|암사 한손 무기와 함께 쓰는 보조장비|S
+퀘스트·평판|퀘스트 보상|In Dreams (서부 역병지대)|폴드링의 징표|Fordring's Seal|반지|0|5|BiS|신사 치유 반지. 연계 퀘스트 보상|HB
+퀘스트·평판|퀘스트 보상|혈투의 전장 사제 직업 책 퀘스트|엘드레탈라스 왕실 인장|Royal Seal of Eldre'Thalas|장신구|1|5|BiS|신사 최우선 장신구 후보. 직업 책 필요|H
+퀘스트·평판|퀘스트 보상|검은바위 첨탑 퀘스트 (진영별)|야수의 눈|Eye of the Beast|장신구|5|1|강추|암사 주문 치명타 장신구. 보상 선택 주의|BM
+퀘스트·평판|퀘스트 보상|Saving Sharpbeak (동부 내륙지)|정화된 붉은가지 우상|Cleansed Vilebranch Icon|장신구|4|1|잠정|암사 시뮬 상위 장신구 후보|M
+퀘스트·평판|퀘스트 보상|나락 공주 연계 (호드)|오그리마의 눈|Eye of Orgrimmar|반지|4|1|강추|호드 전용 암사 반지 후보|M
+퀘스트·평판|퀘스트 보상|나락 공주 연계 (얼라이언스)|아이언포지의 노래돌|Songstone of Ironforge|반지|4|1|강추|얼라이언스 전용 암사 반지 후보|M
+퀘스트·평판|평판 보상|감시자(The Watchers) · 확고|감시자의 결의 인장|Warden's Signet of Resolve|반지|0|5|BiS|치유 +37, 정신력 +14, 체력 +10. 장기 목표|H
+퀘스트·평판|평판 보상|전쟁노래 협곡 · 확고|드리아드의 손목띠|Dryad's Wrist Bindings|손목|5|5|겸용 상위|암사·신사 모두 상위권. 전장 평판 필요|HBM
+퀘스트·평판|평판 보상|알터랙 계곡 · 확고|생명을 주는 장식|Lei of the Lifegiver|보조장비|0|5|BiS|신사 한손 치유 조합 상위 보조장비|H
+퀘스트·평판|평판 보상|알터랙 계곡 평판|돈 로드리고의 고리|Don Rodrigo's Band|반지|5|1|잠정 BiS|암사 T1 시뮬에서도 상위 후보|M
+퀘스트·평판|평판 보상|아라시 분지 · 확고|무쇠껍질 지팡이|Ironbark Staff|양손 지팡이|5|1|강추|암사 양손 프리레이드 상위 후보|BM
+퀘스트·평판|0.5티어 업그레이드|1단계 · Devout Bracers|고결의 팔보호구|Virtuous Bracers|손목|3|4|T0.5|호드 모크바르 / 얼라 델리아나에게 연계 시작|HT
+퀘스트·평판|0.5티어 업그레이드|2단계 · Devout Belt + Gloves|고결의 허리띠·장갑|Virtuous Belt / Mitts|허리·손|4|4|T0.5|암사/치유용 특성별 버전 선택 확인|HT
+퀘스트·평판|0.5티어 업그레이드|3단계 · Devout Mantle + Skirt + Sandals|고결의 어깨·치마·신발|Virtuous Mantle / Skirt / Sandals|어깨·다리·발|5|4|T0.5|암사 어깨 최상위 후보. 나머지는 착용 장비와 비교|SHT
+퀘스트·평판|0.5티어 업그레이드|4단계 · Devout Crown + Robe|고결의 머리·로브|Virtuous Cowl / Crown / Robe|머리·가슴|5|4|T0.5|암사 머리 우선. 특성별 선택 및 재료 비용 확인|SHT
+`;
+const DATA = RAW.trim().split('\n').map((line,i)=>{const [tab,group,boss,ko,en,slot,shadow,holy,kind,note,sources]=line.split('|');return {id:i,tab,group,boss,ko,en,slot,shadow:+shadow,holy:+holy,kind,note,sources:[...sources]}});
+</script><script>
+const tabs=['던전','공격대','구매·제작','퀘스트·평판'];
+const tabLabels={'던전':'만렙 던전','공격대':'공격대','구매·제작':'구매 · 제작','퀘스트·평판':'퀘스트 · 평판'};
+const notes={'던전':'<strong>먼저 돌 곳</strong> · 암사: 첨탑 하층·나락·혈투 북쪽·솔룸 정문 / 신사: 솔룸 후문·나락·혈투 서쪽·스칼로맨스. 상층은 별도 그룹으로 구분했습니다. 0.5티어를 진행하면 기원 세트도 챙기세요.','공격대':'<strong>현재 T1 공격대 3곳</strong> · 지하 심굴(10인), 하이잘 정상(20인), 오닉시아(40인). 암사의 시뮬 기반 장비는 잠정 추천으로 표시. 입찰은 본특성과 실제 업그레이드, 파티 규칙을 우선하세요.','구매·제작':'<strong>돈부터 쓸 필요 없음</strong> · 암사는 주화 반지→망토, 신사는 치유 반지·장신구를 우선 비교. 착귀는 경매장 시세 확인, 획귀 제작품은 본인 전문기술 필수. 언더마인 장신구는 동시에 1개만 착용할 수 있습니다.','퀘스트·평판':'<strong>무료 보상과 장기 목표</strong> · 반지·장신구 퀘스트를 놓치지 말고 특성별 0.5티어 선택을 확인하세요. 전장 평판은 오래 걸리므로 던전·제작 대안과 병행하세요.'};
+const groupOrder=['스트라솔름 정문 (이승)','스트라솔름 후문 (저승)','스칼로맨스','검은바위 나락 (BRD)','검은바위 첨탑 하층 (LBRS)','혈투의 전장 동쪽','혈투의 전장 북쪽','혈투의 전장 서쪽','검은아귀 요새 (신규)','구체자의 정원 (신규)','검은바위 첨탑 상층 (별도)','하이잘 정상 (20인)','지하 심굴 (10인)','오닉시아의 둥지 (40인)','언더마인 주화 (무법항)','경매장 / 제작 의뢰','본인 제작 (사제 재봉)','퀘스트 보상','평판 보상','0.5티어 업그레이드'];
+const $=s=>document.querySelector(s);let tab='던전',spec='all',group='';let checked=new Set();try{checked=new Set(JSON.parse(localStorage.getItem('forever-priest-20261217-v1')||'[]'))}catch(e){}
+// 같은 아이템을 여러 드롭처·탭에 표시한 경우 진행 상태 공유
+const key=d=>d.en;const save=()=>{try{localStorage.setItem('forever-priest-20261217-v1',JSON.stringify([...checked]))}catch(e){}};
+const stars=(n,type)=>n?`<span class="stars ${type}" title="${n}점 / 5" aria-label="별 ${n}개">${'★'.repeat(n)}<span class="rest">${'☆'.repeat(5-n)}</span></span>`:'<span class="none" title="추천 안 함">—</span>';
+const roleScore=d=>spec==='shadow'?d.shadow:spec==='holy'?d.holy:spec==='both'?Math.min(d.shadow,d.holy):Math.max(d.shadow,d.holy);
+const bossOrder=new Map();DATA.forEach(d=>{let k=d.group+'|'+d.boss;if(!bossOrder.has(k))bossOrder.set(k,bossOrder.size)});
+const sourceLinks=d=>d.sources.filter(k=>SOURCES[k]).map(k=>`<a class="ref" target="_blank" rel="noopener noreferrer" href="${SOURCES[k][1]}" title="${SOURCES[k][0]}">${({S:'암사',H:'신사',M:'시뮬',B:'BiS',T:'T0.5',V:'T1',R:'레이드 드롭',D:'드롭',K:'드롭',F:'DB',G:'DB',C:'주화',W:'DB'})[k]}</a>`).join('');
+function renderTabs(){$('#tabs').innerHTML=tabs.map(t=>`<button class="tab ${t===tab?'active':''}" data-tab="${t}" aria-pressed="${t===tab}">${tabLabels[t]} <span>${DATA.filter(d=>d.tab===t).length}</span></button>`).join('')}
+function renderRoutes(){const groups=groupOrder.filter(g=>DATA.some(d=>d.tab===tab&&d.group===g));$('#route').innerHTML=['',...groups].map(g=>`<button data-group="${g}" class="${group===g?'chosen':''}" aria-pressed="${group===g}">${g?(g.replace('검은바위 ','').replace(' (별도)','').replace(' (이승)','').replace(' (저승)','')):'전체 획득처'}</button>`).join('')}
+function render(){renderTabs();renderRoutes();$('#notice').innerHTML=notes[tab];const q=$('#search').value.trim().toLowerCase();let list=DATA.filter(d=>d.tab===tab&&(!group||d.group===group)&&(!$('#slot').value||d.slot.includes($('#slot').value))&&(!q||[d.ko,d.en,d.group,d.boss,d.slot,d.note,d.kind].join(' ').toLowerCase().includes(q))&&(spec!=='both'||Math.min(d.shadow,d.holy)>=3)&&(spec==='both'||roleScore(d)>0)&&(!$('#high').checked||roleScore(d)>=4));const uniques=new Set(list.map(key));const done=[...uniques].filter(k=>checked.has(k)).length;$('#counter').textContent=`${done}/${uniques.size}`;$('#bar').style.width=(uniques.size?100*done/uniques.size:0)+'%';if($('#hide').checked)list=list.filter(d=>!checked.has(key(d)));if(!list.length){$('#result').innerHTML='<div class="empty">조건에 해당하는 장비가 없습니다. 검색어나 필터를 변경해 보세요.</div>';return}$('#result').innerHTML=groupOrder.filter(g=>list.some(d=>d.group===g)).map(g=>{const rows=list.filter(d=>d.group===g);if(tab!=='공격대')rows.sort((a,b)=>roleScore(b)-roleScore(a)||bossOrder.get(a.group+'|'+a.boss)-bossOrder.get(b.group+'|'+b.boss));return `<section class="group"><header class="grouphead"><h2>${g} <small>· ${rows.length}개</small></h2><span class="summary">최우선 ${rows.filter(d=>roleScore(d)===5).length}개 · 추천 ${rows.filter(d=>roleScore(d)===4).length}개</span></header><div class="tablewrap"><table><thead><tr><th class="check">획득</th><th class="boss">보스 / 획득처</th><th class="item">아이템</th><th class="slot">부위</th><th class="rating shadowtext">암사</th><th class="rating holytext">신사</th><th class="why">추천 이유 · 출처</th></tr></thead><tbody>${rows.map(d=>{const tier=d.kind.includes('T0')||d.kind.includes('T1'),temp=d.kind.includes('잠정')||d.kind.includes('확인'),bis=d.kind.includes('BiS')&&!temp;return `<tr class="${checked.has(key(d))?'owned':''}"><td class="check"><input type="checkbox" data-id="${d.id}" ${checked.has(key(d))?'checked':''} aria-label="${d.ko} 획득"></td><td class="boss">${d.boss}</td><td class="item"><span class="itemname">${d.ko}</span><span class="en">${d.en}</span><span class="labels"><span class="pill ${tier?'tier':temp?'temp':bis?'bis':''}">${d.kind}</span>${Math.min(d.shadow,d.holy)>=3?'<span class="pill shared">겸용</span>':''}</span></td><td class="slot">${d.slot}</td><td class="shadow-col"><span class="rowrating"><span class="mobilelabels">암사</span>${stars(d.shadow,'shadow')}</span></td><td class="holy-col"><span class="rowrating"><span class="mobilelabels">신사</span>${stars(d.holy,'')}</span></td><td class="why"><div class="reason">${d.note}</div>${sourceLinks(d)}</td></tr>`}).join('')}</tbody></table></div></section>`}).join('')}
+$('#tabs').addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(!b)return;tab=b.dataset.tab;group='';render()});$('#route').addEventListener('click',e=>{const b=e.target.closest('[data-group]');if(b){group=b.dataset.group;render()}});$('#specs').addEventListener('click',e=>{const b=e.target.closest('[data-spec]');if(!b)return;spec=b.dataset.spec;$('#specs').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));render()});['search','slot','high','hide'].forEach(id=>$('#'+id).addEventListener(id==='search'?'input':'change',render));$('#result').addEventListener('change',e=>{if(!e.target.matches('input[data-id]'))return;const d=DATA[+e.target.dataset.id];if(e.target.checked)checked.add(key(d));else checked.delete(key(d));save();render()});$('#reset').addEventListener('click',()=>{if(confirm('이 브라우저의 획득 체크를 모두 지울까요?')){checked.clear();save();render()}});['머리','목','어깨','등','가슴','손목','손','허리','다리','발','반지','장신구','한손 무기','양손 지팡이','보조장비','마법봉'].forEach(x=>$('#slot').insertAdjacentHTML('beforeend',`<option>${x}</option>`));$('#sources').innerHTML=Object.values(SOURCES).map(([name,url])=>`<a href="${url}" target="_blank" rel="noopener noreferrer">${name}</a>`).join('');render();
+</script></body></html>
